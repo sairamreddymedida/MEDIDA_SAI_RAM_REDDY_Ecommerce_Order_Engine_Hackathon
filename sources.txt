@@ -1,0 +1,13 @@
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\Main.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\cli\CLIMenu.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\Cart.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\CartItem.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\Order.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\OrderItem.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\OrderStatus.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\models\Product.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\services\AuditService.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\services\CartService.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\services\OrderService.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\services\PaymentService.java
+D:\MainProject\ecommerce-java\ecommerce-java\src\main\java\com\ecommerce\services\ProductService.java
